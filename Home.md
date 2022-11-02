@@ -1,4 +1,5 @@
-## Ik heb de website marktplaats gekozen, en deze site heeft een accessibility rating van 81.
+# all-human-wcag-audit: Marktplaats
+Ik heb de website marktplaats gekozen, en deze site heeft een accessibility rating van 81.
 ***
 ![Schermopname (25)](https://user-images.githubusercontent.com/112855854/197475884-cec88407-34b0-4b85-ab7f-5028695c9258.png)
 ***
@@ -21,5 +22,3 @@ Voor de interactieve elementen was het bij de meeste buttons duidelijk dat het e
 
 ### Headings en landmarks test:
 Bij de headings and landmarks was er niet veel gebruik gemaakt van headings waardoor de belangrijke delen niet makkelijk ertussen uit te filteren waren. Ook werd er geen goed gebruik gemaakt van nav en header elementen waardoor gebruikers niet snel tussen deze elementen konden springen.
-
-Over het algemeen vind ik het een redelijk goede website voor accessibility, maar er zijn zeker nog verbeterpunten.
