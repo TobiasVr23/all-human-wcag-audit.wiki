@@ -7,10 +7,13 @@ De verbeterpunten zijn:
 * Dit is ook makkelijk op te lossen door een titel te geven. 
 * Ook is de contrast tussen de kleuren die Marktplaats gebruikt (wit en licht-oranje) niet heel sterk.
 
-Met de keyboard test waren vrijwel alle buttons en links keyboard-focusable.
+Keyboard test:
+Ik heb door alle elementen kunnen scrollen door de tab knop te gebruiken. Niet-interactieve content kon ook niet geselecteerd worden met tab dus dat is ook een pluspunt.
 
-Met de screenreader ging het ook prima, alle afbeeldingen hebben labels. Het logo en de zoekbutton helaas niet. Ik heb hiervoor het programma NVDA gebruikt.
+Met de screenreader ging het ook prima, alle afbeeldingen hebben labels. Het logo en de zoekbutton helaas niet. De screenreader ging de website op logische volgorde af. Er waren wel een paar elementen wat voor de screenreader onzichtbaar was en daardoor was de accessibility score wat lager. Ik heb hiervoor het programma NVDA gebruikt.
 
-Voor de interactieve elementen was het bij de meeste buttons duidelijk dat het een link was maar dat ontbrak nog wel op sommige plekken.
+Voor de interactieve elementen was het bij de meeste buttons duidelijk dat het een link was maar dat ontbrak nog wel op sommige plekken. Ook had elk interactief element een hover functie ie liet zien wanneer de muis er op staat.
 
-Bij de headings and landmarks was er niet veel gebruik gemaakt van headings waardoor de belangrijke delen niet makkelijk ertussen uit te filteren waren.
+Bij de headings and landmarks was er niet veel gebruik gemaakt van headings waardoor de belangrijke delen niet makkelijk ertussen uit te filteren waren. Ook werd er geen goed gebruik gemaakt van nav en header elementen waardoor gebruikers niet snel tussen deze elementen konden springen.
+
+Over het algemeen vind ik het een redelijk goede website voor accessibility, maar er zijn zeker nog verbeterpunten.
